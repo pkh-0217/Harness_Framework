@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "echo [harness] Stop hook placeholder: replace with your stack's verify command (lint/build/test) in .claude/settings.json, matching CLAUDE.md"
+            "command": "echo [harness] Stop hook is a placeholder - set your lint/build/test verify command in .claude/settings.json to match CLAUDE.md"
           }
         ]
       }
